@@ -1,0 +1,31 @@
+version: 2
+
+multi-ecosystem-groups:
+  ruby-version:
+    schedule:
+      interval: "weekly"
+
+updates:
+- package-ecosystem: bundler
+  directory: "/"
+  schedule:
+    interval: weekly
+  open-pull-requests-limit: 10
+  multi-ecosystem-group: ruby-version
+  patterns:
+    - ruby
+
+- package-ecosystem: docker
+  directory: "/"
+  schedule:
+    interval: weekly
+  open-pull-requests-limit: 10
+  multi-ecosystem-group: ruby-version
+  patterns:
+    - "*"
+
+- package-ecosystem: github-actions
+  directory: "/"
+  schedule:
+    interval: weekly
+  open-pull-requests-limit: 10
