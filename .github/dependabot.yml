@@ -10,7 +10,6 @@ updates:
   directory: "/"
   schedule:
     interval: weekly
-  open-pull-requests-limit: 10
   multi-ecosystem-group: ruby-version
   patterns:
     - ruby
@@ -19,7 +18,6 @@ updates:
   directory: "/"
   schedule:
     interval: weekly
-  open-pull-requests-limit: 10
   multi-ecosystem-group: ruby-version
   patterns:
     - "*"
